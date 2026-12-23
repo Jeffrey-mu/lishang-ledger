@@ -1,0 +1,57 @@
+{
+  "name": "lishang-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "礼尚：把每一份人情，记得清清楚楚。本地优先的人情往来簿。",
+  "license": "MIT",
+  "author": "Jeffrey",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jeffrey-mu/lishang-ledger.git"
+  },
+  "homepage": "https://github.com/Jeffrey-mu/lishang-ledger#readme",
+  "bugs": {
+    "url": "https://github.com/Jeffrey-mu/lishang-ledger/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c green,cyan \"tsx watch server/index.ts\" \"vite\"",
+    "build": "npm run build:client && npm run build:server",
+    "build:client": "vite build",
+    "build:server": "tsc -p tsconfig.server.json",
+    "start": "node dist/server-build/server/index.js",
+    "seed": "tsx server/seed.ts",
+    "clear": "tsx server/seed.ts --clear",
+    "test": "node --import tsx --test server/tests/*.test.ts",
+    "test:e2e": "npm run build && node scripts/e2e.mjs",
+    "visual": "node scripts/visual-check.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.server.json --noEmit",
+    "lint": "biome lint .",
+    "format": "biome format --write .",
+    "check": "npm run typecheck && npm run lint && npm test"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.12",
+    "express": "^5.1.0",
+    "lucide-react": "^0.554.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.6"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.3.8",
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "concurrently": "^9.2.1",
+    "playwright-core": "^1.57.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.4"
+  }
+}

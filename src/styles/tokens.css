@@ -1,0 +1,89 @@
+:root {
+  color-scheme: light;
+
+  /* Paper & surfaces */
+  --paper: #f3eee4;
+  --paper: oklch(0.949 0.017 82);
+  --paper-deep: #eae1d2;
+  --paper-deep: oklch(0.917 0.024 80);
+  --paper-soft: #f7f2e9;
+  --surface: #fcf9f3;
+  --surface: oklch(0.982 0.011 84);
+  --surface-strong: #fffdf8;
+
+  /* Ink & text */
+  --ink: #16332c;
+  --ink: oklch(0.272 0.04 165);
+  --ink-deep: #0f2620;
+  --ink-2: #22433a;
+  --text: #1c2925;
+  --text: oklch(0.255 0.02 160);
+  --text-2: #465750;
+  --text-3: #5f6c66;
+  --muted: #6f6a5e;
+  --line: #ded3c2;
+  --line-strong: #cbbca6;
+  --line-soft: rgba(90, 68, 40, 0.1);
+
+  /* On dark surfaces */
+  --on-ink: #f4ecdd;
+  --on-ink-2: #c9d3c9;
+  --on-ink-muted: #9fb1a7;
+  --line-ink: rgba(244, 236, 221, 0.13);
+
+  /* Accents */
+  --vermilion: #b0422d;
+  --vermilion-deep: #8f3322;
+  --vermilion-soft: #f5e1d8;
+  --vermilion-tint: #faefe9;
+  --jade: #27685a;
+  --jade-deep: #1c5245;
+  --jade-soft: #dcebe4;
+  --jade-tint: #eef5f1;
+  --gold: #b3894e;
+  --gold-soft: #f0e3ce;
+  --gold-bright: #e2bd7e;
+  --danger: #a2352a;
+  --danger-deep: #82261d;
+  --danger-soft: #f6e2dd;
+  --focus: #1f6f5f;
+
+  /* Type */
+  --font-display: "Songti SC", "STSong", "Noto Serif SC", "Source Han Serif SC", "SimSun", serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB",
+    "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  --font-num: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", "Songti SC", "Noto Serif SC",
+    serif;
+
+  /* Radius scale */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-2xl: 30px;
+  --radius-pill: 999px;
+
+  /* Spacing ladder */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 40px;
+  --space-9: 48px;
+
+  /* Elevation */
+  --shadow-card: 0 1px 2px rgba(50, 37, 18, 0.04), 0 16px 36px -28px rgba(50, 37, 18, 0.38);
+  --shadow-pop: 0 2px 6px rgba(22, 51, 44, 0.08), 0 28px 80px -30px rgba(22, 51, 44, 0.5);
+  --shadow-sheet: 0 30px 70px -38px rgba(15, 38, 32, 0.75);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 0.16s;
+  --dur: 0.28s;
+
+  --sidebar-w: 244px;
+}
